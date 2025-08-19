@@ -5,7 +5,6 @@ import { router as imgrandom } from "./api/imgrandom";
 import bodyParser from "body-parser";
 import cors from "cors";
 
-
 export const app = express();
 
 app.use(
@@ -20,4 +19,3 @@ app.use(bodyParser.text());
 app.use("/user", index);
 app.use("/imgrandom", imgrandom);
 app.use("/upload",upload);
-
